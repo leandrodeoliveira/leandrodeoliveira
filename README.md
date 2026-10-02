@@ -19,6 +19,8 @@ Atualmente estou direcionando minha carreira para as áreas de Dados e Business 
 •	Tecnólogo em Análise e Desenvolvimento de Sistemas – FATEC SP (2021 – 2024)
 
 
+
+
 **Técnico**
 
 •	Especialização Técnica em Gestão de Projetos (EaD) – Centro Paula Souza (2024)
