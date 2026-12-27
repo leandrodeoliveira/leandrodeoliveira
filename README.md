@@ -1,13 +1,13 @@
 ### Olá! Eu sou Leandro de Oliveira👋 ### 
 
 ### 🛠️ Sobre Mim
-Sou Analista de Infraestrutura Jr, graduado em Análise e Desenvolvimento de Sistemas pela FATEC-SP e estudante de Engenharia de Computação na UNIVESP. 
+Sou Analista de Infraestrutura Jr., graduado em Análise e Desenvolvimento de Sistemas pela FATEC-SP e graduando em Engenharia de Computação pela UNIVESP.
 
-Tenho experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando na resolução de incidentes, suporte a usuários e gestão de ambientes tecnológicos.
+Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando na resolução de incidentes, suporte a usuários e gestão de ambientes tecnológicos.
 
-Atualmente estou direcionando minha carreira para as áreas de Dados e Business Intelligence, desenvolvendo conhecimentos em SQL, Python, Power BI, análise de dados e tecnologias voltadas à tomada de decisão baseada em dados.
+💻 Atualmente, estou direcionando minha carreira para Desenvolvimento de Software, com foco em Python, automação de processos e criação de soluções tecnológicas, buscando aprimorar meus conhecimentos em programação, desenvolvimento de aplicações e boas práticas de software.
 
-🚀 Sempre em busca de aprendizado contínuo, novos desafios e oportunidades para transformar tecnologia e dados em soluções que gerem valor para pessoas e organizações.
+🚀 Estou em constante evolução profissional, buscando novos desafios e oportunidades para aplicar meus conhecimentos, desenvolver projetos e contribuir com soluções tecnológicas que gerem valor para pessoas e organizações.
 
 
 ### 📚 Formação Acadêmica
