@@ -23,7 +23,7 @@ Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, at
 
 **Técnico**
 
-•	Especialização Técnica em Gestão de Projetos (EaD) – Centro Paula Souza (2024)
+•	Especialização Técnica em Gestão de Projetos (EaD) – Centro Estadual de Educação Tecnológica Paula Souza - CEETEPS (2024)
 
 •	Técnico em Administração – Etec Parque da Juventude (2020 – 2021)
 
