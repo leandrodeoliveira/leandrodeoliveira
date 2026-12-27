@@ -12,6 +12,12 @@ Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, at
 
 ### 📚 Formação Acadêmica
 
+
+**Pós - Graduação**
+
+• Docência na Educação Profissional de Nível Técnico e Profissionalizante – Uniasselvi (2026)
+
+
 **Graduação**
 
 •	Bacharelado em Engenharia de Computação - UNIVESP (2025 – 2030)
