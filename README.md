@@ -3,7 +3,7 @@
 ### 🛠️ Sobre Mim
 Sou Analista de Infraestrutura Jr., graduado em Análise e Desenvolvimento de Sistemas pela FATEC-SP e graduando em Engenharia de Computação pela UNIVESP.
 
-Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando na resolução de incidentes, suporte a usuários e gestão de ambientes tecnológicos.
+Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando na resolução de incidentes e suporte a usuários.
 
 💻 Atualmente, estou direcionando minha carreira para Desenvolvimento de Software, com foco em Python, automação de processos e criação de soluções tecnológicas, buscando aprimorar meus conhecimentos em programação, desenvolvimento de aplicações e boas práticas de software.
 
