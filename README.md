@@ -1,7 +1,7 @@
 ### Olá! Eu sou Leandro de Oliveira👋 ### 
 
 ### 🛠️ Sobre Mim
-Sou Analista de Infraestrutura Jr., graduado em Análise e Desenvolvimento de Sistemas pela FATEC-SP e graduando em Engenharia de Computação pela UNIVESP.
+Sou Analista de Infraestrutura Jr., graduado em Análise e Desenvolvimento de Sistemas pela FATEC-SP e graduando em Ciência de Dados pela UNIVESP.
 
 Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando na resolução de incidentes e suporte a usuários.
 
@@ -13,17 +13,11 @@ Possuo experiência em suporte técnico, Service Desk e infraestrutura de TI, at
 ### 📚 Formação Acadêmica
 
 
-**Pós - Graduação**
-
-• Docência na Educação Profissional de Nível Técnico e Profissionalizante – Uniasselvi (2026)
-
-
 **Graduação**
 
-•	Bacharelado em Engenharia de Computação - UNIVESP (2025 – 2030)
+•	Bacharelado em Ciência de Dados - UNIVESP (2025 – 2028)
 
 •	Tecnólogo em Análise e Desenvolvimento de Sistemas – FATEC SP (2021 – 2024)
-
 
 
 
